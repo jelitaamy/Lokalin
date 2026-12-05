@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>LOKALIN — Direktori &amp; Katalog UMKM Kota Medan</title>
+  <link rel="icon" type="image/png" href="/images/lokalin-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <button class="brand-btn" id="btn-home-logo" aria-label="Beranda LOKALIN">
+          <img class="brand-logo-img" src="/images/lokalin-icon.png" alt="Logo LOKALIN" />
+          <div class="brand-text">
+            <span class="brand-name">LOKALIN<span class="brand-dot" aria-hidden="true">.</span></span>
+          </div>
+        </button>
+
+        <nav class="landing-nav-links" id="topbar-nav-center" aria-label="Menu utama"></nav>
+
+        <div class="topbar-actions" id="topbar-actions">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-wrap no-dock" id="main-wrap">
+      <div class="container" id="view-container">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </main>
+
+    <!-- Sticky Cart Bar (Detail Menu) -->
+    <div class="sticky-cart-bar hidden" id="sticky-cart-bar" role="region" aria-label="Ringkasan keranjang">
+      <div class="sticky-cart-info">
+        <span class="sticky-cart-count tabular" id="sticky-cart-count">0 item</span>
+        <span class="sticky-cart-total tabular" id="sticky-cart-total">Rp0</span>
+      </div>
+      <button class="sticky-cart-cta" id="btn-sticky-cart">Lihat keranjang</button>
+    </div>
+
+    <!-- Notched Bottom Navigation -->
+    <nav class="bottom-nav-dock hidden" id="bottom-nav-dock" aria-label="Navigasi utama" style="--active-index: 0;">
+      <div class="bnav-surface-clip" aria-hidden="true">
+        <div class="bnav-surface-slider">
+          <div class="bnav-wing"></div>
+          <svg class="bnav-notch-svg" width="120" height="64" viewBox="0 0 120 64" fill="none" preserveAspectRatio="none">
+            <path d="M 0 0 L 8 0 C 24 0 22 44 60 44 C 98 44 96 0 112 0 L 120 0 L 120 64 L 0 64 Z"/>
+            <path d="M 0 0.5 L 8 0.5 C 24 0.5 22 44.5 60 44.5 C 98 44.5 96 0.5 112 0.5 L 120 0.5" stroke-width="1" fill="none"/>
+          </svg>
+          <div class="bnav-wing"></div>
+        </div>
+      </div>
+      <div class="bnav-fab-track" aria-hidden="true">
+        <div class="bnav-fab-circle" id="bnav-fab-circle"></div>
+      </div>
+      <div class="bnav-items" id="bnav-items"></div>
+    </nav>
+  </div>
+
+  <!-- Modal / Bottom Sheet Root -->
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-sheet" id="modal-sheet"></div>
+  </div>
+
+  <!-- Simulated OTP Delivery Notification (Dev/Local Mode) -->
+  <div class="otp-sim-banner hidden" id="otp-sim-banner" role="alert" aria-live="assertive"></div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
