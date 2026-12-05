@@ -1,0 +1,12 @@
+{
+  "name": "lokalin-medan",
+  "version": "1.0.0",
+  "description": "LOKALIN - Platform Digital untuk Menemukan & Mempromosikan UMKM Lokal di Kota Medan",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
