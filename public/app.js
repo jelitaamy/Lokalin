@@ -1403,7 +1403,7 @@ function renderLoginPage() {
         <div class="auth-hint-box">
           <strong>Akun Demo Terdaftar:</strong><br/>
           ${state.loginRole === 'mitra'
-            ? 'Merchant (Warung Kopi Medan Baru): <code class="tabular">081260001122</code> · Sandi: <code>medan123</code>'
+            ? '<div>Paket Dasar: <code class="tabular">081377124789</code> · Sandi: <code>medan123</code></div><div>Usaha Naik Kelas: <code class="tabular">081260002201</code> · Sandi: <code>medan123</code></div><div>Eksklusif Sultan: <code class="tabular">081260003301</code> · Sandi: <code>medan123</code></div>'
             : 'Pembeli: <code class="tabular">081234567899</code> · Sandi: <code>medan123</code>'}
         </div>
 
